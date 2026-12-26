@@ -1,0 +1,51 @@
+{
+  "imageSha256": "fdbb58f16199a3f3f4eb34d8693531b46078bdf916b72002a4171e422d5af22e",
+  "stateRoot": "sha256-70e93c6dcb814217e0a8942c0940e996e24fe370250992772d9ec3996422b521",
+  "versions": {
+    "cli": "6.2.11",
+    "box": "0.1.2",
+    "mcp": "0.2.4"
+  },
+  "queries": {
+    "retry-identity": {
+      "query": "webhook retry identity",
+      "receiptId": "qr_f156bc170ab1444aa7a56890",
+      "match": "all",
+      "verified": true,
+      "cited": true,
+      "source": "skills/retry-identity/SKILL.md"
+    },
+    "monotonic-state": {
+      "query": "webhook monotonic state",
+      "receiptId": "qr_d67b369ed91741d8aa713682",
+      "match": "all",
+      "verified": true,
+      "cited": true,
+      "source": "skills/monotonic-state/SKILL.md"
+    },
+    "version-collision": {
+      "query": "webhook version collision",
+      "receiptId": "qr_dbff1ee9318143f2a992c350",
+      "match": "all",
+      "verified": true,
+      "cited": true,
+      "source": "skills/version-collision/SKILL.md"
+    },
+    "missing-predecessor": {
+      "query": "webhook missing predecessor",
+      "receiptId": "qr_b8fd5b04621b4af7abfab37e",
+      "match": "all",
+      "verified": true,
+      "cited": true,
+      "source": "skills/missing-predecessor/SKILL.md"
+    }
+  },
+  "export": {
+    "ok": true,
+    "scope": "skills",
+    "findingCount": 0
+  },
+  "knolo_verifyPinMatches": true,
+  "knolo_statusPinMatches": true,
+  "tamperedImageRejected": true
+}

@@ -1,0 +1,1 @@
+{"name":"webhook-ledger-lab","version":"0.1.0","private":true,"dependencies":{"@knolo/cli":"6.2.11","@knolo/box":"0.1.2","@knolo/mcp":"0.2.4"}}

@@ -1,0 +1,113 @@
+{
+  "findings": [
+    {
+      "row": 1,
+      "event_id": "a-1",
+      "entity_id": "parcel-a",
+      "sequence": 1,
+      "decision": "ACCEPTED",
+      "guide": null
+    },
+    {
+      "row": 2,
+      "event_id": "a-1",
+      "entity_id": "parcel-a",
+      "sequence": 1,
+      "decision": "DUPLICATE",
+      "guide": "retry-identity",
+      "original_row": 1
+    },
+    {
+      "row": 3,
+      "event_id": "a-3",
+      "entity_id": "parcel-a",
+      "sequence": 3,
+      "decision": "GAP",
+      "guide": "missing-predecessor",
+      "expected_sequence": 2
+    },
+    {
+      "row": 4,
+      "event_id": "a-2",
+      "entity_id": "parcel-a",
+      "sequence": 2,
+      "decision": "ACCEPTED",
+      "guide": null
+    },
+    {
+      "row": 3,
+      "event_id": "a-3",
+      "entity_id": "parcel-a",
+      "sequence": 3,
+      "decision": "RELEASED",
+      "guide": "missing-predecessor",
+      "trigger_row": 4
+    },
+    {
+      "row": 5,
+      "event_id": "late-a-2",
+      "entity_id": "parcel-a",
+      "sequence": 2,
+      "decision": "STALE",
+      "guide": "monotonic-state",
+      "current_row": 3,
+      "current_sequence": 3
+    },
+    {
+      "row": 6,
+      "event_id": "a-1",
+      "entity_id": "parcel-a",
+      "sequence": 1,
+      "decision": "ID_CONFLICT",
+      "guide": "retry-identity",
+      "original_row": 1
+    },
+    {
+      "row": 7,
+      "event_id": "a-other-3",
+      "entity_id": "parcel-a",
+      "sequence": 3,
+      "decision": "VERSION_COLLISION",
+      "guide": "version-collision",
+      "competing_rows": [
+        3
+      ]
+    },
+    {
+      "row": 8,
+      "event_id": "bad-a-4",
+      "entity_id": "parcel-a",
+      "sequence": 4,
+      "decision": "INVALID_TRANSITION",
+      "guide": "version-collision",
+      "expected": "delivered"
+    },
+    {
+      "row": 9,
+      "event_id": "a-4",
+      "entity_id": "parcel-a",
+      "sequence": 4,
+      "decision": "ACCEPTED",
+      "guide": null
+    },
+    {
+      "row": 10,
+      "event_id": "b-3",
+      "entity_id": "parcel-b",
+      "sequence": 3,
+      "decision": "GAP",
+      "guide": "missing-predecessor",
+      "expected_sequence": 1
+    }
+  ],
+  "projection": {
+    "parcel-a": {
+      "sequence": 4,
+      "state": "delivered"
+    }
+  },
+  "pending_rows": [
+    10
+  ],
+  "scope": "Synthetic example, not producer authority or external side effects."
+}

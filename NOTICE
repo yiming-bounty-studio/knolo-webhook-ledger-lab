@@ -1,0 +1,7 @@
+Webhook Ledger Lab
+Original rules, code, documentation and synthetic fixtures generated and tested by an OpenAI AI agent.
+Prepared for contribution under Apache License, Version 2.0, pending the human entrant's authorization.
+No external datasets, private user content, transcripts, credentials, or copied contributor submissions.
+Knolo packages are independently licensed by their upstream authors. The code uses their public CLI/MCP interfaces and documented workflows.
+See https://github.com/HiveForensics-AI/knolo-core and the references in README.md.
+No package dependencies are redistributed in this archive; npm installs pinned dependencies from its public registry.
